@@ -1,0 +1,1 @@
+{ "build": { "beforeDevCommand": "pnpm -w run dev", "devPath": "/ui", "distDir": "../dist" }, "package": { "productName": "OpenClaw Control Center" } }

@@ -1,0 +1,15 @@
+:root {
+  --bg: #000000;
+  --fg: #eeeeee;
+  --muted: #999999;
+  --card: #111111;
+  --card-2: #1a1a1a;
+}
+html, body, #__nuxt {
+  height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+}
+.container { padding: 20px; }
+.card { background: var(--card); border: 1px solid #333; padding: 16px; border-radius: 8px; }
+button { background: #222; color: #fff; border: 1px solid #555; padding: 6px 12px; border-radius: 4px; }
